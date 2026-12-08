@@ -1,0 +1,15 @@
+﻿services:
+  - type: web
+    name: svyazka-telegram-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    healthCheckPath: /health
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: SITE_ORIGIN
+        value: https://kokoska1915.github.io
+      - key: PUBLIC_URL
+        sync: false

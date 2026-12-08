@@ -1,0 +1,5 @@
+﻿# Keep secrets and local order data out of GitHub.
+.env
+orders.json
+orders.tmp
+__pycache__/
